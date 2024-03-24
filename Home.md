@@ -26,9 +26,10 @@ Health premium| Uključuje sedam mjesečnih besplatnih konzultacija s liječniko
 Konzultacije sa liječnikom opće prakse| Jednokratne konzultacije s liječnikom opće prakse u predviđenom trajanju od 20 minuta | 25€
 Usluga mobilnog vađenja krvi*| Naš stručan tim dolazi do pacijenta, obavlja vađenje krvi te dostavlja uzorak na potrebnu lokaciju | 30€
 Izlazak na lokaciju korisnika ** | Jedna od naših dostupnih ugovorenih liječnika izlazi na lokaciji korisnika te obavlja pregled uživo | 50€
+
 Napomene:
-* Uz ove usluge studenti mogu ostvariti 10% popusta uz dostavu preslike važeće studentske iskaznice.
-** Izlazak na lokaciju korisnika samo je moguć u većim studentskim gradovima – Zagreb, Osijek, Rijeka,
+*Uz ove usluge studenti mogu ostvariti 10% popusta uz dostavu preslike važeće studentske iskaznice. <br>
+**Izlazak na lokaciju korisnika samo je moguć u većim studentskim gradovima – Zagreb, Osijek, Rijeka,
 Split, Zadar i Varaždin
 
 
@@ -40,7 +41,7 @@ liječnikom obiteljske medicine
 Health premium - Uključuje sedam mjesečnih besplatnih konzultacija s liječnikom 
 
 ### 1.4. Reference
-Dokument opisa problemske domene
+Dokument opisa problemske domene <br>
 “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. 
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 
@@ -49,7 +50,7 @@ U **poglavlju 2** definiramo perspektivu proizvoda, funkcije i mogućnosti koje 
 U **poglavlju 3** ispisani su funkcionalni zahtjevi.
 U **poglavlju 4** ispisani su nefunkcionalni zahtjevi.
 U **poglavlju 5** nalaze se skice zaslona.
-NAOISAT DO KRAJA
+
 ## OPĆENITI OPIS 
 ### 2.1. Perspektiva proizvoda
 MyDoc zamišljen je kao samostalno softversko rješenje koje bi zamijenilo dosadašnji način komuniciranja s liječnicima i dogovaranja termina. Osmišljeno je na principu da se prijavom u sustav u kojem studenti mogu ostvariti popust od 10% skenirajući svoju studentsku iskaznicu, odabiru paket za pretplatu koji im najviše odgovara. Nakon odabira paketa koji im odgovara imaju mogućnost korištenja usluga unutar tog paketa bez naknade, a isto tako i korištenje usluga koje su izvan paketa uz dodatnu naknadu. Dakle sustav zamjenjuje postojeći način obavljanja pregleda za koji se potrebno prvo naručiti pa onda otići na njega, aplikacija predstavlja lakši način za to. Putem e-maila se korisniku pošalje poveznica za zoom video razgovor s liječnikom u kojem korisnik objašnjava razloge potreba za liječničkom pomoći, potom liječnik procjenjuje treba li se vaditi krv korisniku te prepisuje lijek koji korisnik podiže u ljekarni. Isto tako korisnik ima mogućnost odabrati da neko od liječnika dođe k njemu obaviti pregled i vađenje krvi ukoliko mu je to potrebno i ne može otići to obaviti. Softversko rješenje predstavlja aplikaciju koja će se nalaziti na računalu korisnika. Interakcija s drugim sustavima nije predviđena unutar softverskog rješenja. Ima mogućnost korištenja komunikacijske tehnologije, ali ona je opcionalna za svakog korisnika (ukoliko se želi konzultirati sa liječnikom putem zoom aplikacije).
