@@ -157,6 +157,10 @@ Nema dodatnih nefunkcionalnih zahtjeva.
 ### 5.1 Skica zaslona za prijavu u sustav
 [![prijava u sustav telemedicina drawio](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/5d562b34-b5b8-48ff-95f4-2a283d92571b)](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/5d562b34-b5b8-48ff-95f4-2a283d92571b)
 
-### 5.2. Skica zaslona za prikaz korisnika osiguranja- id, ime i prezime, pretplata/individualno koristenje,  kod pretplate koji paket, dolje generiraj izvještaj, dodaj korisnika, izmjeni korisnika, izbrisi korisinika
+### 5.2. Skica zaslona za prikaz korisnika osiguranja
+[![ispiskorisnika drawio](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/47026aff-d1df-44e4-99fe-680625d64496)](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/47026aff-d1df-44e4-99fe-680625d64496)
+
+
+
 
 
