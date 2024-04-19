@@ -55,7 +55,7 @@ Korisnik unosi podatke za prijavu, sustav provjerava unesene podatke i prikazuje
 ### 2.2.5. Dijagram klasa Prijava u sustav i odabir načina korištenja
 
 
-
+## 2.3. Specifikacija slučaja korištenja Pregled liječničkog kartona.
 ### 2.3.1. Detaljna specifikacija za slučaj korištenja Pregled liječničkog kartona
 
 Naziv| Opis
