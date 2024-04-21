@@ -54,6 +54,11 @@ Korisnik unosi podatke za prijavu, sustav provjerava unesene podatke i prikazuje
 
 ### 2.2.5. Dijagram klasa Prijava u sustav i odabir načina korištenja
 
+Pacijent ima apstraktnu klasu korisnik jer nije jedini korisnik aplikacije (postoje još admin i liječnik), apstraktna klasa korisnik se sastoji od imena, prezimena, email adrese i kontakta. Pacijent se sastoji od korisničkog imena i lozinke. Forma za prijavu putem koje korisnik ulazi u aplikaciju se sastoji od text box-a za korisničko ime, text box-a za lozinku i gumba prijava. Repozitorij Način Korištenja pohranjuje odabrani način korištenja ( pretplata ili individualno korištenje). Sloj za pristup bazi podataka sastoji se od uspostave veze, dohvaćanja DataReadera i zatvaranja veze.
+
+![Class Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/c8464002-d9a8-482e-9b52-f0dcc2346305)
+
+
 
 ## 2.3. Specifikacija slučaja korištenja Pregled liječničkog kartona.
 ### 2.3.1. Detaljna specifikacija za slučaj korištenja Pregled liječničkog kartona
@@ -82,12 +87,32 @@ Alternativni proces | (1-2) Isto kao u standardnom procesu. (3') Odabrani pacije
 
 ### 2.3.3. Dijagram slijeda Pregled liječničkog kartona
 
+Liječnik unosi korisničke podatke, sustav provjerava unesene podatke i prikazuje rezultate prijave. Liječnik pristupa odabiru pacijenta, sustav u repozitoriju pacijenti pronalazi odabranog pacijenta, repozitorij prikazuje sustavu odabranog pacijenta, a sustav na sučelju otvara prikaz odabranog pacijenta. Liječnik pritišće gumb Liječnički karton pacijenta, sustav u repozitoriju Liječnički karton pacijenta pronalazi odabrani liječnički karton, repozitorij uspostavlja vezu s bazom podataka, sustav omogućuje pregled liječničkog kartona, repozitorij dohvaća Data Reader iz baze podataka, Reader omogućuje čitanje baze podataka, sustav omogućuje ažuriranje liječničkog kartona, repozitorij pohranjuje ažurirane podatke u bazu podataka i zatvara vezu s bazom podataka.
+
+![Sequence Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/2cbc86d7-729f-448f-86c3-e62631682b22)
+
+
 ### 2.3.4. Dijagram aktivnosti Pregled liječničkog kartona
+
+![Activity Diagram2](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/37a415c5-5985-4859-bc71-51f1980b04b3)
+
 
 ### 2.3.5. Dijagram klasa Pregled liječničkog kartona
 
+
+
+![Class Diagram2](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/b4a73a05-ae4e-4221-a32b-6445ba4f18b4)
+
+
+
 ## 2.4.Kompletan dijagram klasa
 
+![Class Diagram3](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/69c4024c-d784-47df-8155-6c911eba4904)
+
+
 ## 2.5. Kompletan model podataka (ERA model)
+
+![Entity Relationship Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/448c6dcf-44bf-414b-9e9a-a570ad7298dd)
+
 
 
