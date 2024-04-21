@@ -63,7 +63,7 @@ Korisnici MyDoc softverskog rješenja očekuju od softvera sljedeće mogućnosti
 * mogućnost pregleda svih do sad korištenih usluga
 * mogućnost prekida pretplate na neku uslugu ili zamjene paketa pretplate za neki drugi
 ### 2.3. Karakteristike korisnika
-Korisnici aplikacije biti će sve osobe koje se žele pretplatiti na paket usluga liječničkih pregleda ili vađenja kriv. To su različite dobne skupine kao što su studenti, starije osobe, ili osobe u srednjoj životnoj dobi. Isto tako korisnici se razlikuju po zdravstvenom stanju, neki su boljeg zdravstvenog stanja te će se pretplatiti na uslugu s manje pregleda mjesečno, dok su drugi lošijeg zdravstvenog stanja i oni će se pretplatiti na uslugu koja ima pogodnosti više posjeta liječniku i vađenje krvi. Isto tako korisnici se razlikuju po tome jesi li se opredijelili za pretplatu ili su odlučili individualno koristit i plaćati usluge koje su ponuđene unutar aplikacije.
+Korisnici aplikacije biti će admin, pacijent i liječnik. Admini kao korisnici pristupaju aplikaciji radi provjera na samoj aplikaciji i radi održavanja. Pacijenti pri pristupu aplikaciji odabiru način korištenja same aplikacije, odnosno žele li koristiti aplikaciju s pretplatom, da se pretplate na određeni paket i koriste usluge paketa ili žele individualno koristiti usluge koje aplikacija pruža. Liječnici kao korisnici aplikaciji pristupaju u poslovne svrhe, odnosno svojom prijavom obavljaju svoj posao, pregledavaju liječničke kartone pacijenata, odgovaraju na upite pacijenata, održavaju web sastanke s pacijentima te daju konačno mišljenje o bolesti.
 ### 2.4. Ograničenja
 S obzirom da softversko rješenje MyDoc podrazumijeva rad sa privatnim podacima korisnika (osobni podaci, podatci o bolestima, rezultati nekakvih pregleda), isti su podložni GDPR odredbama. Stoga je potrebno osigurati da samo liječnik koji je "zadužen" za korisnika ima pristup njegovim osobnim podacima. Nema dodatnih ograničenja jer softversko rješenje nije u interakciji s drugim sustavima. Isto tako nema ni hardverskih ograničenja jer su karakteristike današnjih računala dovoljne za održavanje softvera ovog tipa. Naručitelj ne postavlja ograničenja s obzirom na alate, tehnologiju izrade i metodološki pristup. 
 ### 2.5. Pretpostavke i ovisnosti
@@ -81,7 +81,7 @@ Izvor/Porijeklo| Osiguravajuća kuća
 
 Identifikator| FZ-2
 -|-
-Zahtjev| Sustav će omogućiti korisnicima da odaberu hoće li koristiti pretplatu
+Zahtjev| Sustav će omogućiti korisnicima da odaberu način korištenja aplikacije
 Obrazloženje| Nakon prijave u sustav korisnici biraju žele li se pretplatiti na određeni paket ili žele usluge koristiti individualno te ih individualno platiti
 Način provjere| Odlaskom na osobne podatke može se provjeriti za koju se opciju odlučio korisnik
 Prioritet[1-5]| 1
@@ -89,9 +89,9 @@ Izvor/Porijeklo| Osiguravajuća kuća
 
 Identifikator| FZ-3
 -|-
-Zahtjev| Sustav će omogućiti korisniku odabir paketa pretplate
-Obrazloženje| Ukoliko se korisnik u prethodnom koraku odlučio za korištenje pretplate dobiva popis paketa i opis usluga koje pružaju te se odlučuje za paket na koji će se pretplatiti.
-Način provjere| Ukoliko se ne izabere određeni paket pretplate, a stisne se nastavi korisnika se vraća na prethodni korak biranja načina korištenja, te ako se želi pretplatiti na neki od paketa ponovno mora stisnuti da želi pretplatu i ovaj put odabrati paket
+Zahtjev| Sustav će omogućiti korisniku praćenje trajanja pretplate i individualno korištenje
+Obrazloženje| Ukoliko se korisnik u prethodnom koraku odlučio za korištenje pretplate, sustav će mu omogućiti da može provjeriti koliko pretplate mu je još ostalo, koje usluge još može iskoristiti i usluge koje je koristio izvan pretplate. Ukoliko se korisnik odlučio za individualno korištenje aplikacije također može provjeriti koje je usluge koristio te koliko to sve košta.
+Način provjere| Korisnik odabire menu koji se odnosi na osobne podatke korisnika, u osobnim podatcima nalazi se opcija pretplate i korištenja u koju kada uđe može pregledati trajanje pretplate, korištenje usluga u paketu i izvan paketa. Ukoliko korisnik nije pretplaćen na neki paket u ovom izborniku korisniku se prikazuju usluge koje je koristio i cijena iskorištenih usluga. 
 Prioritet[1-5]| 1
 Izvor/Porijeklo| Osiguravajuća kuća
 
