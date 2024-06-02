@@ -92,27 +92,29 @@ Liječnik unosi korisničke podatke, sustav provjerava unesene podatke i prikazu
 ![Sequence Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/2cbc86d7-729f-448f-86c3-e62631682b22)
 
 
-### 2.3.4. Dijagram aktivnosti Pregled liječničkog kartona
+### 2.3.4. Dijagram aktivnosti Pregled pacijenta
 
 ![Activity Diagram2](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/37a415c5-5985-4859-bc71-51f1980b04b3)
 
 
-### 2.3.5. Dijagram klasa Pregled liječničkog kartona
+### 2.3.5. Dijagram klasa Pregled pacijenta
 
 
 
-![Class Diagram2](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/b4a73a05-ae4e-4221-a32b-6445ba4f18b4)
+![Class Diagram2](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/358877f1-de70-436e-8868-e6364d574617)
 
 
 
 ## 2.4.Kompletan dijagram klasa
 
-![Class Diagram3](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/69c4024c-d784-47df-8155-6c911eba4904)
+![Class Diagram3](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/bd4e40c2-516e-4aee-a7a6-01d4ecef3c1b)
+
 
 
 ## 2.5. Kompletan model podataka (ERA model)
 
-![Entity Relationship Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/448c6dcf-44bf-414b-9e9a-a570ad7298dd)
+![Entity Relationship Diagram1](https://github.com/foivz/pi2024-zadace-rmarkovic22/assets/162365778/f716a5e1-451d-4766-a20a-5cd69e1a960c)
+
 
 
 
